@@ -2,13 +2,13 @@
 
 # Hi, I'm Daniel Willson
 
-Computer Science student focused on machine learning, artificial intelligence, and software development. I build applied AI projects across computer vision, NLP, recommender systems, MLOps, and full-stack web applications.
+Computer Science graduate focused on machine learning, artificial intelligence, and software development. I build applied AI projects across computer vision, NLP, recommender systems, MLOps, and full-stack web applications.
 
 I am especially interested in turning research ideas into working systems: training models, evaluating them properly, building usable interfaces, and learning how to make AI applications reliable outside notebooks.
 
 ## About Me
 
-- Computer Science student with a strong interest in AI, ML, and scalable software systems
+- Computer Science graduate with a strong interest in AI, ML, and scalable software systems
 - Building projects with Python, PyTorch, TensorFlow, Flask, React, Node.js, and PostgreSQL
 - Exploring computer vision, LLM applications, Bayesian networks, medical imaging, and reinforcement learning
 - Interested in end-to-end ML workflows, from data preprocessing and modeling to deployment and monitoring
