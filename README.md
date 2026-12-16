@@ -20,23 +20,49 @@ I am especially interested in turning research ideas into working systems: train
 - Learning MLOps, CI/CD, infrastructure-as-code, and model deployment practices
 - Improving full-stack development skills through practical AI-powered applications
 
+## Publications
+
+**Published**
+
+- **An AI-driven framework for diabetic foot ulcer classification, segmentation, and depth estimation.** S. Debnath, D. W. Velladurai et al. *Scientific Reports* (Nature Portfolio), 2026. [doi:10.1038/s41598-026-52864-2](https://doi.org/10.1038/s41598-026-52864-2)
+- **Hybrid Mamba and UNet++ framework for robust diabetic foot ulcer segmentation.** D. W. Velladurai, R. Venkatesan, S. Debnath, J. Kishore, V. Tiwari. *Discover Applied Sciences* 8, 1135, 2026. [doi:10.1007/s42452-026-09128-5](https://doi.org/10.1007/s42452-026-09128-5)
+- **Gesture to Speech for Regional Language.** S. Debnath, M. Senbagavalli, D. W. Velladurai, P. V. Gunakimath. *MIND 2025*, CCIS 2981, Springer Nature, 2026, pp. 1-12.
+
+**Accepted**
+
+- **Multimodal Fusion of Fundus Images and OCT using Hybrid Vision Transformers.** D. W. Velladurai, Akshay N., Tharini G., N. Noushad, Revathi T. CVR 2026 (Lecture Notes in Networks and Systems, Springer).
+- **Hybrid ResNet50-Xception Framework for Diabetic Foot Ulcer Classification.** D. W. Velladurai, S. Debnath, K. Ramalakshmi, Radha R. AICTA 2025 (Lecture Notes in Networks and Systems, Springer).
+
+**Under review**
+
+- **Adaptive Few-Shot Learning for Surface Defect Detection using Hybrid Vision Transformers.** D. W. Velladurai, G. Manasa, A. Kurian. *Signal, Image and Video Processing*, Springer.
+
+ORCID: [0009-0008-1379-8716](https://orcid.org/0009-0008-1379-8716)
+
 ## Tech Stack
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 
-**Machine Learning and AI**
+**Machine Learning and Data**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFCD00?style=flat&logo=huggingface&logoColor=black)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
 
 **Web Development**
 
@@ -44,15 +70,36 @@ I am especially interested in turning research ideas into working systems: train
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=flat&logo=htmx&logoColor=white)
+![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 
-**Databases and Tools**
+**Databases**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+
+**Cloud and DevOps**
+
+![Google_Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white)
+![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+**Tools and Testing**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS_Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+![Supertest](https://img.shields.io/badge/Supertest-333333?style=flat)
 
 ## Featured Projects
 
