@@ -56,29 +56,50 @@ I am especially interested in turning research ideas into working systems: train
 
 ## Featured Projects
 
-### Adaptive Few-Shot Learning Defect Detection System
+### Medical Imaging
 
-A meta-learning system for steel surface defect detection using Prototypical Networks, spatial attention, episodic training, and prototype refinement. The project focuses on few-shot classification, Grad-CAM interpretability, t-SNE embedding analysis, and multi-seed evaluation.
+**[Mamba-UNet++ for Diabetic Foot Ulcer Segmentation](https://github.com/DanielWill-1/Mamba-UNet-for-Diabetic-Foot-Ulcer-Segmentation)**
+A hybrid segmentation model combining UNet++ dense skip connections with Mamba state-space blocks for long-range spatial context, with deep supervision, augmentation and boundary-aware evaluation.
 
-### Mamba-UNet for Diabetic Foot Ulcer Segmentation
+**[Diabetic Foot Ulcer Analysis Demo](https://github.com/DanielWill-1/DFU-Research-Project)**
+A Streamlit app for classification, wound segmentation, Grad-CAM and LIME explanations, relative depth and an LLM-written report. Also available as a [Flask pipeline](https://github.com/DanielWill-1/DFU-Research-Web-Project) with four-class classification and PDF reports. Research demo, not a medical device.
 
-A hybrid medical image segmentation project combining UNet-style dense skip connections with state-space modeling ideas for long-range spatial dependency learning. The project explores deep supervision, augmentation, and boundary-aware evaluation for diabetic foot ulcer segmentation.
+**[Diabetic Retinopathy Staging with Hybrid Vision Transformers](https://github.com/DanielWill-1/Hybrid-Vision-Transformers-for-Diabetic-Retinopathy-Staging)**
+Cross-attention fusion of fundus photographs and OCT scans to predict diabetic macular edema and retinopathy stage.
 
-### End-to-End Diabetes Prediction Pipeline
+### Machine Learning and Computer Vision
 
-An applied MLOps project covering the machine learning lifecycle, including preprocessing, model training, experiment organization, CI/CD, infrastructure-as-code concepts, and automated deployment workflows.
+**[Few-Shot Steel Surface Defect Classification](https://github.com/DanielWill-1/Adaptive-FSL-defect-detection-system-CIS)**
+Prototypical Networks with a TinyViT backbone and episodic training on the NEU surface defect dataset, with Grad-CAM, t-SNE analysis and multi-seed runs.
 
-### Auto Comic Translator
+**[Quantum Machine Learning Experiments](https://github.com/DanielWill-1/quantum-machine-learning-project)**
+A controlled study in PennyLane and PyTorch of whether a simulated quantum circuit improves chest X-ray classification over classical and frozen-circuit baselines.
 
-An OCR and translation pipeline for webcomic panels. The project combines text detection, translation, and image processing to support automated multilingual comic reading workflows.
+**[Spotify Music Recommender System](https://github.com/DanielWill-1/Music-Recommender)**
+Recommendations from audio features using content-based filtering, K-Means, PCA similarity and a popularity-aware hybrid.
 
-### Finite Automata Simulator
+**[End-to-End Diabetes Prediction Pipeline](https://github.com/DanielWill-1/End-to-End-Prediction-Pipeline-with-CI-CD--IaC--and-Automated-Model-Retraining)**
+An MLOps project: automated retraining, a FastAPI service in Docker, GitHub Actions CI/CD and Terraform on Google Cloud.
 
-A visual DFA/NFA simulator for learning automata theory through state transitions, path tracing, and graph-based visualization. Built with Flask, React, and Graphviz.
+### Applications and Tools
 
-### Spotify Music Recommender System
+**Hobbyistt** (private repository)
+A web app for people with hobbies: join communities, post and reply, and find, host and sign up for events. Built with React, TypeScript, Firebase sign-in and Supabase with row-level security.
 
-A machine learning recommender system using audio features, content-based filtering, K-Means clustering, PCA-based similarity, and a hybrid popularity-aware recommendation strategy.
+**[Audentra](https://github.com/DanielWill-1/Audentra)** ([live demo](https://audentra.onrender.com/demo))
+Fill in forms by talking. Speech or text becomes structured fields that you check and save. Built with Django, HTMX, Supabase and Groq.
+
+**[Auto Comic Translator](https://github.com/DanielWill-1/Inkshift)**
+A browser extension and local server that translate Japanese, Korean and Chinese comics into English entirely on your own computer.
+
+**[GhostLedger](https://github.com/DanielWill-1/GhostLedger)**
+A local-first personal finance app backed by SQLite, with CSV import and export and an optional AI assistant.
+
+**[GhostLink](https://github.com/DanielWill-1/GhostLink)** (work in progress)
+Browser-to-browser encrypted chat over WebRTC, joined by QR code, using the Web Crypto API.
+
+**[Finite Automata Simulator](https://github.com/DanielWill-1/finite-automata)**
+Build, draw and test DFAs and NFAs. Built with Flask and Graphviz.
 
 ## Areas I Am Learning
 
